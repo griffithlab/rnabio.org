@@ -37,6 +37,97 @@ Dr. Obi Griffith is Professor of Medicine and Assistant Director at the McDonnel
 
 ***
 
+### Felicia Gomez
+<nav class="nav  nav--social">
+{% for link in site.contact_felicia %}
+    {% assign id = link[0] | downcase %}
+    {% capture refer %}{{link[1]}}{% endcapture %}
+<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
+{% endfor %}
+</nav>
+{% include figure.html image="/assets/Authors/FeliciaGomez.png" position="right" class="rounded-circle" width="300"%}
+Felicia Gomez is an Assistant Professor of Medicine at Washington University in St. Louis. She is leading a research program focused on lymphoma genomics with the goal of describing somatic events that are characteristic of this malignancy. She also collaborates with members of the Griffith and Fehniger laboratories, as well was the Washington University Genomics Tumor Board. <br><br><br><br>
+
+***
+
+### Chris A. Miller
+<nav class="nav  nav--social">
+{% for link in site.contact_chris %}
+    {% assign id = link[0] | downcase %}
+    {% capture refer %}{{link[1]}}{% endcapture %}
+<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
+{% endfor %}
+</nav>
+{% include figure.html image="/assets/Authors/ChrisMiller.png" position="right" class="rounded-circle" width="300" %}
+Chris Miller is an Associate Professor in the Division of Oncology and a member of the McDonnell Genome Institute. His focus is on developing and applying computational tools to provide insight into the origins and progression of cancer. Dr. Miller received Bachelor degrees in Biology and Computer Science from Truman State University. He received his PhD in Computational Biology from Baylor College of Medicine. His core research interests include understanding the clonal architecture of tumors and how they evolve in response to therapy, with a special focus on hematologic cancers. His research also focuses on effective designing and targeting of cancer immunotherapies, developing open-source software for interpreting and visualizing genomic data, and integrative analysis that translates multi-dimensional genomic data into both functional and actionable contexts.
+
+***
+
+### Kelsy C. Cotto
+<nav class="nav  nav--social">
+{% for link in site.contact_kelsy %}
+    {% assign id = link[0] | downcase %}
+    {% capture refer %}{{link[1]}}{% endcapture %}
+<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
+{% endfor %}
+</nav>
+{% include figure.html image="/assets/Authors/KelsyCotto.png" position="right" class="rounded-circle" width="300" %}
+Kelsy was a PhD candidate in the Molecular Cell Biology program at Washington University in St. Louis. She completed her undergraduate degree at Mercer University in 2016, where she earned a B.S. in Biochemistry and Molecular Biology. She is interested in developing methods to analyze multiple types of sequencing data in order to better understand regulatory mutations and splicing within cancer, particularly with respect to personalized cancer vaccine design. Dr. Cotto now work in the biotech industry in San Francisco.
+
+***
+
+### Zachary L. Skidmore
+<nav class="nav  nav--social">
+{% for link in site.contact_zach %}
+    {% assign id = link[0] | downcase %}
+    {% capture refer %}{{link[1]}}{% endcapture %}
+<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
+{% endfor %}
+</nav>
+{% include figure.html image="/assets/Authors/ZacharySkidmore.png" position="right" class="rounded-circle" width="300" %}
+Zachary Skidmore is a staff scientist at the McDonell Genome Institute at Washington University in Saint Louis. His undergraduate work was completed at the Ohio State University where he obtained a B.Sc. in molecular biology. Graduate work was performed at the University of Illinois where he obtained a M.eng in bioinformatics. His research focus is in the realm of cancer biology where he uses and develops tools and techniques to aid in the analysis and interpretation of cancer sequencing data. He has worked on several large sequencing projects across many cancer types and has expertise in a variety of languages (perl, R, bash, python, typescript, angular2). He is the creator and maintainer of the bioconductor package GenVisR, a graphics program designed to help visualize cohort level genomic data.
+
+***
+
+### My Hoang
+<nav class="nav  nav--social">
+{% for link in site.contact_my %}
+    {% assign id = link[0] | downcase %}
+    {% capture refer %}{{link[1]}}{% endcapture %}
+<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
+{% endfor %}
+</nav>
+{% include figure.html image="/assets/Authors/MyHoang.png" position="right" class="rounded-circle" width="300"%}
+My Hoang is a PhD candidate in the Computational and Systems Biology program at Washington University in St. Louis, where she works in the Griffith Lab. She received her B.A. in Biochemistry from Earlham College in 2020. Her research focuses on multi-omics analysis for personalized cancer vaccine development, integrating DNA and RNA sequencing (short- and long-read), single-cell, and immunopeptidomics data to predict and validate neoantigens. She is a contributing author to <a href="https://pvactools.readthedocs.io">pVACtools</a>, where she maintains pVACsplice and pVACview, and to the <a href="https://github.com/wustl-oncology/analysis-wdls">analysis-wdls</a> neoantigen prediction workflows used in multiple cancer vaccine clinical trials. She has served as a genomics consultant on personalized cancer vaccine trials, contributing to vaccine designs for human patients, and helped validate the first single-cell TCR sequencing protocol for canine samples. My has been a teaching assistant and lecturer for the CSHL Advanced Sequencing Technologies &amp; Bioinformatics Analysis course and the WashU bfx-workshop, where she teaches RNA-seq analysis and helps maintain the course cloud computing environments. <br><br>
+
+***
+
+### Huiming Xia
+<nav class="nav  nav--social">
+{% for link in site.contact_huiming %}
+    {% assign id = link[0] | downcase %}
+    {% capture refer %}{{link[1]}}{% endcapture %}
+<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
+{% endfor %}
+</nav>
+{% include figure.html image="/assets/Authors/HuimingXia.png" position="right" class="rounded-circle" width="300"%}
+Huiming Xia was a PhD Candidate in the Computational Systems & Biology program at Washington University in St. Louis. She graduated from Carnegie Mellon University in 2017 with a dual degree in Computational Biology and Chemistry. Dr. Xia is interested in developing machine learning models for improving current strategies of neoantigen design and prioritization for cancer immunotherapy. Dr. Xia now works for Moderna.<br><br><br><br>
+
+***
+
+### Miller Richters
+<nav class="nav  nav--social">
+{% for link in site.contact_megan %}
+    {% assign id = link[0] | downcase %}
+    {% capture refer %}{{link[1]}}{% endcapture %}
+<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
+{% endfor %}
+</nav>
+{% include figure.html image="/assets/Authors/MeganRichters.png" position="right" class="rounded-circle" width="300"%}
+Miller Richters was a PhD Candidate in the Molecular Genetics and Genomics program at Washington University in St. Louis and now works for Natera, Inc. Miller graduated from the University of Louisiana at Monroe in 2014 with a B.S. in Biology. Dr. Miller is interested in assessing the impact of intratumoral heterogeneity on neoantigen prediction accuracy as well as exploring novel sources of neoantigens for personalized cancer vaccines. <br><br><br><br>
+
+***
+
 ### Brian Haas
 <nav class="nav  nav--social">
 {% for link in site.contact_brian %}
@@ -50,7 +141,6 @@ Dr. Obi Griffith is Professor of Medicine and Assistant Director at the McDonnel
 Brian Haas earned a master’s degree in molecular biology and biochemistry at the State University of Albany, N.Y., and after discovering his passion for deciphering the genetic blueprint of life, decided to enter the then-burgeoning field of bioinformatics. He has since been pursuing his dream of doing bioinformatics and genome research, along the way earning a separate master’s degree in computer science at Johns Hopkins University. Brian has been working in the genomics field since 1999, first with The Institute for Genomic Research in Rockville, Md. He joined the Broad Institute in 2007 and is currently a senior computational biologist within the Klarman Cell Observatory. His research is focused on developing and supporting open source bioinformatics software tools and using computational techniques to explore aspects of molecular biology, particularly in the study of transcriptomes.
 
 ***
-
 
 ### Allegra Petti
 <nav class="nav  nav--social">
@@ -106,58 +196,6 @@ Dr. Wagner was an <a href="https://www.cancer.gov/grants-training/training/fundi
 
 ***
 
-### Kelsy C. Cotto
-<nav class="nav  nav--social">
-{% for link in site.contact_kelsy %}
-    {% assign id = link[0] | downcase %}
-    {% capture refer %}{{link[1]}}{% endcapture %}
-<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
-{% endfor %}
-</nav>
-{% include figure.html image="/assets/Authors/KelsyCotto.png" position="right" class="rounded-circle" width="300" %}
-Kelsy was a PhD candidate in the Molecular Cell Biology program at Washington University in St. Louis. She completed her undergraduate degree at Mercer University in 2016, where she earned a B.S. in Biochemistry and Molecular Biology. She is interested in developing methods to analyze multiple types of sequencing data in order to better understand regulatory mutations and splicing within cancer, particularly with respect to personalized cancer vaccine design. Dr. Cotto now work in the biotech industry in San Francisco.
-
-***
-
-### Zachary L. Skidmore
-<nav class="nav  nav--social">
-{% for link in site.contact_zach %}
-    {% assign id = link[0] | downcase %}
-    {% capture refer %}{{link[1]}}{% endcapture %}
-<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
-{% endfor %}
-</nav>
-{% include figure.html image="/assets/Authors/ZacharySkidmore.png" position="right" class="rounded-circle" width="300" %}
-Zachary Skidmore is a staff scientist at the McDonell Genome Institute at Washington University in Saint Louis. His undergraduate work was completed at the Ohio State University where he obtained a B.Sc. in molecular biology. Graduate work was performed at the University of Illinois where he obtained a M.eng in bioinformatics. His research focus is in the realm of cancer biology where he uses and develops tools and techniques to aid in the analysis and interpretation of cancer sequencing data. He has worked on several large sequencing projects across many cancer types and has expertise in a variety of languages (perl, R, bash, python, typescript, angular2). He is the creator and maintainer of the bioconductor package GenVisR, a graphics program designed to help visualize cohort level genomic data.
-
-***
-
-### Chris A. Miller
-<nav class="nav  nav--social">
-{% for link in site.contact_chris %}
-    {% assign id = link[0] | downcase %}
-    {% capture refer %}{{link[1]}}{% endcapture %}
-<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
-{% endfor %}
-</nav>
-{% include figure.html image="/assets/Authors/ChrisMiller.png" position="right" class="rounded-circle" width="300" %}
-Chris Miller is an Associate Professor in the Division of Oncology and a member of the McDonnell Genome Institute. His focus is on developing and applying computational tools to provide insight into the origins and progression of cancer. Dr. Miller received Bachelor degrees in Biology and Computer Science from Truman State University. He received his PhD in Computational Biology from Baylor College of Medicine. His core research interests include understanding the clonal architecture of tumors and how they evolve in response to therapy, with a special focus on hematologic cancers. His research also focuses on effective designing and targeting of cancer immunotherapies, developing open-source software for interpreting and visualizing genomic data, and integrative analysis that translates multi-dimensional genomic data into both functional and actionable contexts.
-
-*** 
-
-### Huiming Xia
-<nav class="nav  nav--social">
-{% for link in site.contact_huiming %}
-    {% assign id = link[0] | downcase %}
-    {% capture refer %}{{link[1]}}{% endcapture %}
-<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
-{% endfor %}
-</nav>
-{% include figure.html image="/assets/Authors/HuimingXia.png" position="right" class="rounded-circle" width="300"%}
-Huiming Xia was a PhD Candidate in the Computational Systems & Biology program at Washington University in St. Louis. She graduated from Carnegie Mellon University in 2017 with a dual degree in Computational Biology and Chemistry. Dr. Xia is interested in developing machine learning models for improving current strategies of neoantigen design and prioritization for cancer immunotherapy. Dr. Xia now works for Moderna.<br><br><br><br>
-
-***
-
 ### Saad Khan
 <nav class="nav  nav--social">
 {% for link in site.contact_saad %}
@@ -170,31 +208,3 @@ Huiming Xia was a PhD Candidate in the Computational Systems & Biology program a
 Saad Khan is a Bioinformatics Scientist at Washington University in St. Louis. He graduated with Ph.D in Informatics from University of Missouri-Columbia in December 2019. His current work focuses on understanding Acute Myeloid Leukemia at the single cell level using Single cell RNA-sequencing analysis. He is interested in developing informatics approaches in Single cell RNA-seq to better understand cancer. <br><br><br><br>
 
 ***
-
-### Miller Richters
-<nav class="nav  nav--social">
-{% for link in site.contact_megan %}
-    {% assign id = link[0] | downcase %}
-    {% capture refer %}{{link[1]}}{% endcapture %}
-<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
-{% endfor %}
-</nav>
-{% include figure.html image="/assets/Authors/MeganRichters.png" position="right" class="rounded-circle" width="300"%}
-Miller Richters was a PhD Candidate in the Molecular Genetics and Genomics program at Washington University in St. Louis and now works for Natera, Inc. Miller graduated from the University of Louisiana at Monroe in 2014 with a B.S. in Biology. Dr. Miller is interested in assessing the impact of intratumoral heterogeneity on neoantigen prediction accuracy as well as exploring novel sources of neoantigens for personalized cancer vaccines. <br><br><br><br>
-
-***
-
-### Felicia Gomez
-<nav class="nav  nav--social">
-{% for link in site.contact_felicia %}
-    {% assign id = link[0] | downcase %}
-    {% capture refer %}{{link[1]}}{% endcapture %}
-<a class="link" target="_blank" href="{{refer}}" title="{{link[0]}}">{% include icon.html id=id %}</a>
-{% endfor %}
-</nav>
-{% include figure.html image="/assets/Authors/FeliciaGomez.png" position="right" class="rounded-circle" width="300"%}
-Felicia Gomez is an Assistant Professor of Medicine at Washington University in St. Louis. She is leading a research program focused on lymphoma genomics with the goal of describing somatic events that are characteristic of this malignancy. She also collaborates with members of the Griffith and Fehniger laboratories, as well was the Washington University Genomics Tumor Board. <br><br><br><br>
-
-***
-
-
